@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+bash tools/build-index.sh
+bash tools/wiki-lint.sh
+bash tools/check-links.sh
+bash tools/check-template-leakage.sh
+
+git diff --exit-code -- wiki/meta/index.md wiki/meta/adr-index.md >/dev/null || {
+  echo "生成索引发生变化。提交前请先 stage 它们。" >&2
+  exit 1
+}
