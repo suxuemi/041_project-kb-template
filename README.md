@@ -80,11 +80,39 @@ bash tools/check-template-leakage.sh
 bash tools/run-tool-tests.sh
 ```
 
-如果使用 git hook：
+安装本地 git hook：
 
 ```bash
 bash tools/install-hooks.sh
 ```
+
+## 初始化和自动化边界
+
+同事拿到仓库后，SOP 已经在仓库里，不需要额外安装。需要手动做的是初始化项目内容、安装本地 hook、运行校验。
+
+最小初始化：
+
+```bash
+git clone https://github.com/suxuemi/project-kb-template.git my-project-kb
+cd my-project-kb
+bash tools/install-hooks.sh
+bash tools/run-tool-tests.sh
+```
+
+不会自动发生的事：
+
+- 不会自动安装 Codex、Claude、Cursor 或其它工具的 skill。
+- 不会自动读取所有 SOP；不同 AI 工具的入口文件识别能力不同。
+- 不会自动创建项目专属 spec、ADR、issue 或 backlog。
+- 不会自动替你判断公开仓库和私有材料的边界。
+
+使用约定：
+
+- `AGENTS.md` 是跨工具入口；让同事和 AI 先读它。
+- `CLAUDE.md` 是完整工作手册；文件名是历史命名，不只给 Claude 用。
+- `wiki/meta/*.md` 里的 SOP 是主路径；skill 只能作为可选增强。
+- 本仓默认不放 `.claude/skills/`，避免把某一个工具的机制绑死到通用模板。
+- 如果团队确实要 skill，建议另建工具专属安装说明或脚本，不要默认自动安装。
 
 ## 日常使用
 
