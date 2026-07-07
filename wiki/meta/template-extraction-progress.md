@@ -37,8 +37,8 @@ owner: "@team"
 | `wiki/meta/sop-multi-session.md` | 并行工作协调 | 已审查 | 包含框架改动规则 |
 | `wiki/meta/sop-session-closeout.md` | 收尾和交接 | 已审查 | 已作为通用 SOP 加入 |
 | `wiki/meta/sop-framework-extraction.md` | 框架抽取流程 | 已审查 | 固化逐个审查、去项目化、校验和台账更新 |
-| `wiki/meta/sop-review.md` | 审查流程 | 已审查 | 固化证据优先、风险排序和结论格式 |
-| `wiki/meta/check-mechanism-map.md` | 检查机制地图 | 已审查 | 对齐人工规则和机器检查 |
+| `wiki/meta/sop-review.md` | 审查流程 | 已审查 | 固化证据优先、BLOCK/WARN/PASS、角色边界和修复闭环 |
+| `wiki/meta/check-mechanism-map.md` | 检查机制地图 | 已审查 | 对齐人工规则、机器检查和对抗审查边界 |
 | `wiki/meta/schema.md` | wiki 元数据字段规范 | 已审查 | 最小 lint 兼容字段规范 |
 | `wiki/specs/_template.md` | 规格契约模板 | 已审查 | 已补 G0、权限、数据、验收、风险和验证 |
 | `wiki/issues/_template.md` | 问题模板 | 已审查 | 已补状态、非目标和关闭条件 |

@@ -21,7 +21,7 @@ owner: "@team"
 | L1 本地收尾 | 改完后 | `build-index`、`wiki-lint`、`check-links`、`run-tool-tests` | 在本地发现问题 |
 | L2 Git hook | commit 前 | `.githooks/pre-commit` | 防止索引、lint、链接问题进入提交 |
 | L3 CI | PR / push | `.github/workflows/wiki-ci.yml` | 防止绕过本地检查 |
-| L4 人工审查 | 合并前或交付前 | `wiki/meta/sop-review.md` | 找脚本不能判断的逻辑问题 |
+| L4 对抗审查 | 合并前、发布前或交付前 | `wiki/meta/sop-review.md` | 找脚本不能判断的逻辑、证据和角色边界问题 |
 
 ## 当前规则覆盖
 
@@ -36,10 +36,11 @@ owner: "@team"
 | 来源项目词不泄漏进模板 | `wiki/meta/sop-framework-extraction.md` | `tools/check-template-leakage.sh` |
 | 框架抽取状态可追踪 | `wiki/meta/template-extraction-progress.md` | 人工审查 |
 | 交付必须有证据 | `wiki/meta/sop-increment-delivery.md` | 人工审查 |
+| 审查结论必须有证据边界 | `wiki/meta/sop-review.md` | 对抗审查 |
+| 阻断风险不得静默降级 | `wiki/meta/sop-review.md` | 对抗审查 |
 
 ## 待增强
 
 - 根据真实项目需要添加更强的死链锚点检查。
 - 根据产品代码仓添加模块地图生成检查。
 - 根据 UI 技术栈添加 token 或组件漂移检查。
-
