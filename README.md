@@ -34,16 +34,17 @@
 
 ### 1. 复制模板
 
-把本目录复制成新项目知识库目录：
+克隆模板仓库到新项目知识库目录：
 
 ```bash
-cp -R /Users/tony/Work/01_Data/041_project-kb-template /path/to/new-project-kb
+git clone https://github.com/suxuemi/project-kb-template.git /path/to/new-project-kb
 cd /path/to/new-project-kb
 ```
 
-如果要纳入 git：
+如果新项目要使用自己的 git 历史：
 
 ```bash
+rm -rf .git
 git init
 git add .
 git commit -m "chore: initialize project knowledge base"
